@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Swayam Jadhav portfolio</title>
+<meta name="description" content="Portfolio of Swayam Jadhav, full stack developer and Computer Engineering student in Nashik.">
+<meta property="og:title" content="Swayam Jadhav, Full Stack Developer">
+<meta property="og:description" content="Projects, experience and certificates.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f0f0f">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="claude:search" content="A personal developer portfolio with about, experience, skills, projects, achievements, certificates, education and contact sections. Visitors browse projects and switch between light and dark themes. It has a dark and blue style with a large centred name.">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/devicon@2.16.0/devicon.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="bar"><a class="logo" href="#top" aria-label="Swayam Jadhav, home">SVJ</a><nav id="nav" aria-label="Main"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#achievements">Achievements</a><a href="#certificates">Certificates</a><a href="#contact">Contact</a></nav><button id="theme" class="round" aria-label="Switch light or dark theme">☀</button><a class="btn primary aboutbtn" href="#about">About me</a><button id="menu" class="round" aria-label="Menu" aria-expanded="false">☰</button></div></header>
+<main id="top">
+<div class="hero"><div class="rail" id="socials"></div><span class="badge" id="badge"></span><h1 id="name"></h1><p class="role" id="headline"></p><p class="lead" id="intro"></p><div class="row" id="resumeTop"></div></div>
+<div class="stats" id="stats"></div>
+<section id="about"><div class="wrap"><p class="kicker">About me</p><h2>I'm <em id="first"></em>,<small id="role2"></small></h2>
+<div class="about"><div class="col"><div class="card"><p id="quote"></p><b class="blue" id="quoteName"></b></div><div class="card"><b class="big" id="internCount"></b><span>Internships completed</span></div></div>
+<img id="photo" alt="" hidden>
+<div class="col"><div class="card"><b class="big" id="years"></b><span>Years of coding</span></div><div class="card"><b class="blue">Core stack</b><div class="chips" id="core"></div></div></div></div>
+<p class="lead" id="aboutText"></p><div class="row" id="actions"></div></div></section>
+<section id="skills"><div class="wrap"><p class="kicker">What I do</p><h2>My skills</h2><div class="grid two" id="skillsList"></div></div></section>
+<section id="projects"><div class="wrap"><p class="kicker">My work</p><h2>Projects</h2><div class="grid" id="projectsList"></div></div></section>
+<section id="resume"><div class="wrap"><p class="kicker">Background</p><h2>My resume</h2><div class="grid two">
+<div id="education"><h3 class="colhead">Education</h3><div class="stack" id="educationList"></div></div>
+<div id="experience"><h3 class="colhead">Experience</h3><div class="stack" id="experienceList"></div></div></div></div></section>
+<section id="achievements"><div class="wrap"><p class="kicker">Achievements</p><h2>Competitions and sports</h2><div class="grid two" id="achievementsList"></div></div></section>
+<section id="certificates"><div class="wrap"><p class="kicker">Certificates</p><h2>Certifications and courses</h2><div class="grid" id="certificatesList"></div></div></section>
+<section id="activities"><div class="wrap"><p class="kicker">Co-curricular</p><h2>Leadership and activities</h2><div class="grid two" id="activitiesList"></div></div></section>
+<section id="contact"><div class="wrap">
+<div class="chead"><div><p class="kicker">Contact me</p><h2>Get in touch now</h2></div><p class="note" id="contactNote"></p></div>
+<div class="contact"><div class="panel stack" id="contactCards"></div>
+<form id="form" class="panel"><input id="cname" placeholder="Name.." aria-label="Name" autocomplete="name" required maxlength="100"><input id="cemail" type="email" placeholder="Email.." aria-label="Email" autocomplete="email" required maxlength="200"><input id="cphone" type="tel" placeholder="Phone.." aria-label="Phone" autocomplete="tel" maxlength="30"><textarea id="cmsg" rows="7" placeholder="Message.." aria-label="Message" required maxlength="3000"></textarea><input id="website" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true"><div class="full"><button class="primary">SEND MESSAGE</button><p id="status" role="status"></p></div></form></div></div></section>
+</main>
+<footer><div class="wrap"><div class="brand"><p class="sign"><span id="sign1"></span><em id="sign2"></em><small>Personal portfolio</small></p></div><div class="reach" id="reach"></div><p id="foot"></p></div></footer>
+<a id="chat" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" hidden><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"><path d="M12 3a9 9 0 1 1-4.5 16.8L3 21l1.2-4.5A9 9 0 0 1 12 3z"/><path d="M8 12h.01M12 12h.01M16 12h.01"/></svg></a>
+<script src="config.js"></script><script src="content.js"></script><script src="db.js"></script><script src="app.js"></script>
+</body>
+</html>
