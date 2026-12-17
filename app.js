@@ -21,24 +21,12 @@ function computed() {
 }
 const tel = p => "tel:" + p.replace(/[^+\d]/g, "");
 
-// Show the first six cards; a button reveals the rest.
-const CAP = 6, WORDS = { projects: "projects", achievements: "achievements", certificates: "certificates" };
-function capList(key) {
-  const list = $(key + "List"), cards = [...list.children], extra = cards.length - CAP;
-  list.parentElement.querySelector(".more")?.remove();
-  if (extra <= 0) return;
-  const btn = el("button", "", "btn outline more"); btn.type = "button"; btn.setAttribute("aria-controls", list.id);
-  const set = open => { cards.slice(CAP).forEach(c => c.hidden = !open); btn.setAttribute("aria-expanded", open); btn.textContent = open ? "Show fewer \u2191" : "Show " + extra + " more " + WORDS[key] + " (" + cards.length + " total) \u2193"; };
-  btn.onclick = () => { const open = btn.getAttribute("aria-expanded") !== "true"; set(open); if (!open) $(key).scrollIntoView({ behavior: "smooth" }); };
-  set(false); list.after(btn);
-}
 function render() {
   const p = data.profile, n = computed();
   const fill = v => String(v || "").replace(/\{(\w+)\}/g, (m, k) => k in n ? n[k] : m);
   $("internCount").textContent = n.internships; $("years").textContent = n.years;
   $("contactNote").textContent = p.contactNote || "";
   for (const [id, key] of [["name","name"],["headline","headline"],["intro","intro"],["aboutText","about"],["badge","badge"],["role2","headline"],["quote","quote"],["quoteName","name"]]) $(id).textContent = p[key] || "";
-  $("availability").textContent = fill(p.availability); $("availability").hidden = !p.availability;
   $("first").textContent = p.name.split(" ")[0];
   $("photo").hidden = !safe(p.photo); if (safe(p.photo)) { $("photo").src = p.photo; $("photo").alt = p.name; }
   $("resumeTop").replaceChildren(); add($("resumeTop"), link("Resume", p.resume, "btn primary"));
@@ -73,7 +61,6 @@ function render() {
       if (key === "achievements") card.append(trophy(), body);
       return card;
     }));
-    if (["projects","achievements","certificates"].includes(key)) capList(key);
   }
 }
 
