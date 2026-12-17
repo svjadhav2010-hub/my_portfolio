@@ -1,9 +1,9 @@
 (async () => {
 const $ = id => document.getElementById(id);
 const FIELDS = {
-  profile:["name","headline","badge","quote","corestack","whatsapp","codingSince","cgpa","gradYear","contactNote","intro","about","email","phone","location","photo","github","linkedin","leetcode","resume"],
+  profile:["name","headline","badge","quote","corestack","whatsapp","codingSince","availability","cgpa","gradYear","contactNote","intro","about","email","phone","location","photo","github","linkedin","leetcode","resume"],
   stats:["value","label"], skills:["title","items"], experience:["title","org","date","text","link","linkLabel"],
-  projects:["title","tags","text","live","code","image"], achievements:["title","org","date","image","link"],
+  projects:["title","tags","text","live","code","image","link","linkLabel"], achievements:["title","org","date","image","link","linkLabel"],
   certificates:["title","org","date","image","link"], activities:["title","text","image"], education:["title","org","date","text"]
 };
 const LONG = ["intro","about","text","items"], UPLOAD = ["photo","resume","image"];

@@ -51,7 +51,7 @@ nav{display:flex;gap:28px;margin-right:auto} nav a{color:var(--ink);text-decorat
 .skill .chips{justify-content:center;margin-top:20px} .skill .chips span{font-size:1rem;padding:10px 16px}
 .colhead{font-size:2rem;margin-bottom:14px}
 .stack .card{border-left:4px solid var(--acc)}
-#achievementsList .card{display:flex;gap:18px;align-items:center} #achievementsList svg{flex:none;color:var(--link)} #achievementsList .meta{margin:0}
+#achievementsList .card{display:flex;flex-wrap:wrap;gap:18px;align-items:center;align-content:flex-start} #achievementsList .card>div{flex:1;min-width:0} #achievementsList .shot{flex:0 0 100%;aspect-ratio:16/9;object-position:center;margin:0} #achievementsList svg{flex:none;color:var(--link)} #achievementsList .meta{margin:0}
 .contact{display:grid;grid-template-columns:1fr 2fr;gap:26px;margin-top:36px;align-items:start}
 .pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0 14px}
 .contact .card b{display:block;font-size:1.05rem}
@@ -98,3 +98,7 @@ footer{background:radial-gradient(ellipse at top left,color-mix(in srgb,var(--ac
 @media(max-width:520px){.stats{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:420px){.info b,.reach b{font-size:.9rem}}
 .item{margin-bottom:14px}.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}main.admin{max-width:760px;padding-top:28px;padding-bottom:60px}
+.card[hidden]{display:none!important}
+.more{display:block;margin:28px auto 0;cursor:pointer}
+.avail{font-weight:700;color:var(--link);margin:14px 0 0;text-align:center}
+#activitiesList .shot[src$="futsal-winners.jpg"]{aspect-ratio:1}
